@@ -1,0 +1,54 @@
+{
+  "description": "信息源配置 — 编辑此文件来定制你关注的平台和关键词",
+  "sources": [
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com",
+      "type": "hackernews",
+      "priority": 1,
+      "description": "技术社区风向标"
+    },
+    {
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "type": "github",
+      "priority": 1,
+      "description": "开源项目热度"
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com",
+      "type": "producthunt",
+      "priority": 2,
+      "description": "新产品发现"
+    },
+    {
+      "name": "知乎热榜",
+      "url": "https://www.zhihu.com/hot",
+      "type": "zhihu",
+      "priority": 2,
+      "description": "中文讨论热度"
+    },
+    {
+      "name": "36氪",
+      "url": "https://36kr.com",
+      "type": "36kr",
+      "priority": 3,
+      "description": "科技商业新闻"
+    }
+  ],
+  "keywords": [
+    "AI agent",
+    "one-person company",
+    "indie hacker",
+    "automation",
+    "developer tools",
+    "LLM",
+    "open source"
+  ],
+  "filters": {
+    "min_hn_score": 50,
+    "min_github_stars_growth": 100,
+    "exclude_topics": ["crypto pump", "NFT"]
+  }
+}

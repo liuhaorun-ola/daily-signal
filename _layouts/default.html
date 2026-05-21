@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  {% include head.html %}
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="{{ site.baseurl }}/" class="site-title">📡 {{ site.title }}</a>
+    </header>
+    <main class="content">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <p>{{ site.title }} · <a href="https://github.com">GitHub</a></p>
+    </footer>
+  </div>
+</body>
+</html>

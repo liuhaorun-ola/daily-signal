@@ -1,0 +1,29 @@
+title: 每日决策情报
+description: AI-powered daily decision intelligence
+lang: zh-CN
+future: true
+
+collections:
+  signals:
+    output: true
+    permalink: /signals/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: signals
+    values:
+      layout: signal
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - README.md
+  - LICENSE
+  - .github
+  - "*.sh"
+  - signals
+  - scripts
